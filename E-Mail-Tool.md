@@ -1,5 +1,5 @@
-# eMail Tool zum senden installieren und aktivieren
-Damit der Watchdog oder andere Programmteile eine eMail senden können, muss eine eMail Option installiert werden. Ich habe mich hier für "SendEmail" entschieden. Die Version 1.56 habe ich in meinem Github integriert, somit muss die Software nicht Heruntergeladen werden, was das installieren wesentlich einfacher macht. 
+# E-Mail Tool zum senden installieren und aktivieren
+Damit der Watchdog oder andere Programmteile eine E-Mail senden können, muss eine eMail Option installiert werden. Ich habe mich hier für "SendEmail" entschieden. Die Version 1.56 habe ich in meinem Github integriert, somit muss die Software nicht Heruntergeladen werden, was das installieren wesentlich einfacher macht. 
 Folgende Befehle sind der Reihe nach auszuführen:
 
 ```
@@ -26,7 +26,7 @@ m{^(!?)(?:(SSL(?:v2|v3|v23|v2/3))|(TLSv1(?:_?[12])?))$}i
 ```
 m{^(!?)(?:(SSL(?:v2|v3|v23|v2/3))|(TLSv1[12]?))}i
 ```
-Jetzt müssen die eMail Einstellung in den "parameter.h" definiert werden.
+Jetzt müssen die E-Mail Einstellung in den "parameter.h" definiert werden.
 
 ```
 // sendEmail Parameter
@@ -59,4 +59,4 @@ Mit den Parametern
 #define WDsendEmailReboot           1
 #define WDsendEmailKill             0
 ```
-kann noch definiert werden ob für Kill und/oder Reboot die eMail gesendet werden soll. Beide Parameter auf "0", dann wird keine eMail gesendet und die Software muss __nicht__ installiert werden.
+kann noch definiert werden ob für Kill und/oder Reboot die E-Mail gesendet werden soll. Beide Parameter auf "0", dann wird keine E-Mail gesendet und die Software muss __nicht__ installiert werden.
