@@ -1,5 +1,6 @@
 # eMail Tool zum senden installieren und aktivieren
-Damit der Watchdog oder andere Programmteile eine eMail senden können, muss eine eMail Option installiert werden. Ich habe mich hier für "SendEmail" entschieden. Die Version 1.56 habe ich in meinem Github integriert, somit muss die Software nicht Heruntergeladen werden, was das installieren wesentlich einfacher macht. Folgende Befehle sind der Reihe nach auszuführen:
+Damit der Watchdog oder andere Programmteile eine eMail senden können, muss eine eMail Option installiert werden. Ich habe mich hier für "SendEmail" entschieden. Die Version 1.56 habe ich in meinem Github integriert, somit muss die Software nicht Heruntergeladen werden, was das installieren wesentlich einfacher macht. 
+Folgende Befehle sind der Reihe nach auszuführen:
 
 ```
 pi@raspberry:~$ cd E3dcGui
@@ -10,6 +11,20 @@ pi@raspberrypi ~/E3dcGui $ sudo apt-get install libcrypt-ssleay-perl
 pi@raspberrypi ~/E3dcGui $ sudo apt-get install libnet-ssleay-perl
 pi@raspberrypi ~/E3dcGui $ sudo apt-get install libssl-dev
 pi@raspberrypi ~/E3dcGui $ sudo apt-get install libio-socket-ssl-perl
+pi@raspberrypi ~/E3dcGui $ sudo apt-get install sendemail libio-socket-ssl-perl libnet-ssleay-perl
+```
+Es muss nun noch eine Datei angepasst werden.
+Zum Bearbeiten öffnen:
+```
+sudo nano /usr/share/perl5/IO/Socket/SSL.pm
+```
+Zeile 2289
+```
+m{^(!?)(?:(SSL(?:v2|v3|v23|v2/3))|(TLSv1(?:_?[12])?))$}i
+```
+ändern in:
+```
+m{^(!?)(?:(SSL(?:v2|v3|v23|v2/3))|(TLSv1[12]?))}i
 ```
 Jetzt müssen die eMail Einstellung in den "parameter.h" definiert werden.
 
