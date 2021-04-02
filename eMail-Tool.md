@@ -60,5 +60,3 @@ Mit den Parametern
 #define WDsendEmailKill             0
 ```
 kann noch definiert werden ob für Kill und/oder Reboot die eMail gesendet werden soll. Beide Parameter auf "0", dann wird keine eMail gesendet und die Software muss __nicht__ installiert werden.
-
-__Wichtig:__ Bitte bei neueren Raspberry Versionen zur Fehlerbehebung [Issue#11](https://github.com/nischram/E3dcGui/issues/11) beachten!
