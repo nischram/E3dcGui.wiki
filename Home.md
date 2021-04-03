@@ -2,7 +2,6 @@
 
 ## Ergänzungen zur Anleitung
 Hier findest du nur Ergänzungen, so bleibt die Anleitung etwas übersichtlicher.  
-(Die Anleitung wird in der nächsten Zeit überarbeitet)
 
 * [Bewegungsmelder](https://github.com/nischram/E3dcGui/wiki/Bewegungsmelder)
 * [EMail-Tool](https://github.com/nischram/E3dcGui/wiki/EMail-Tool)
