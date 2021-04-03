@@ -9,3 +9,4 @@ Hier findest du nur Ergänzungen, so bleibt die Anleitung etwas übersichtlicher
 * [Pi-Funktionen deaktivieren](https://github.com/nischram/E3dcGui/wiki/Pi-Funktionen-deaktivieren)
 * [RAMDisk einrichten](https://github.com/nischram/E3dcGui/wiki/RAMDisk)
 * [WiringPI einrichten](https://github.com/nischram/E3dcGui/wiki/WiringPI)
+* [W-LAN einrichten](https://github.com/nischram/E3dcGui/wiki/W-LAN-einrichten)
