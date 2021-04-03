@@ -1,4 +1,4 @@
-# W-Lan einrichten
+# W-LAN einrichten
 Zuvor kannst du dein W-Lan scannen, um zu sehen ob der Pi empfang hat:
 ```
 sudo iwlist wlan0 scan | egrep "(ESSID|IEEE)"
@@ -14,3 +14,4 @@ network={
     psk="ganzgeheimespasswort"
 }
 ```
+Bitte nicht vergessen, dass nur der Pi3 (oder neuer) W-Lan on Board hat, bei einem älteren Pi musst du entweder per Kabel oder per W-LAN-USB-Stick die Netzwerkverbindung herstellen.
