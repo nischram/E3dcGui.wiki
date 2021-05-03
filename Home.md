@@ -9,4 +9,4 @@ Hier findest du nur Ergänzungen, so bleibt die Anleitung etwas übersichtlicher
 * [RAMDisk einrichten](https://github.com/nischram/E3dcGui/wiki/RAMDisk)
 * [WiringPI einrichten](https://github.com/nischram/E3dcGui/wiki/WiringPI)
 * [W-LAN einrichten](https://github.com/nischram/E3dcGui/wiki/W-LAN-einrichten)
-* [Wallbox in Homematic einbinden](https://github.com/nischram/E3dcGui/wiki/Wallbox-in-Homematic-einbinden)
+* [Wallbox in die Homematic einbinden](https://github.com/nischram/E3dcGui/wiki/Wallbox-in-die-Homematic-einbinden)
