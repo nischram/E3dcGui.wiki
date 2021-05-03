@@ -33,6 +33,7 @@ Wenn die Funktion **ohne Display** verwendet wird, muss ein zusätzliches Progra
 make Rscp/wbCheckHM
 ```
 Wenn die Applikation gestartet ist (über crontab etc.) kann ggf. mit `pstree`überprüft werden ob der Programmteil **_wbCheckHM_** läuft.  
+**Information:** Diesen Programmteil überwache ich nicht mit dem **_watchdog_**
 
 ## Beispiel meiner Einstellungen der _parameter.h_ zur Wallbox
 <img width="621" alt="Wallbox_Nico" src="https://user-images.githubusercontent.com/19279623/116916445-9956e480-ac4d-11eb-9eb3-d822cf6b2242.png">
