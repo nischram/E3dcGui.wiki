@@ -5,7 +5,7 @@ Ich habe zwei Optionen eingebaut:
 * Parameter von der Homematic abfragen und an die Wallbox senden  
 
 Beide Funktionen können getrennt von einander verwendet werden, wobei es sicherlich wichtig ist die Werte aus der Wallbox in den Sendevorgang einzubinden.
-**Wichtig:** Wenn die Applikation ohne Display verwendet wird, bitte dieses Kapitel beachten: [Senden ohne Display](https://github.com/nischram/E3dcGui/wiki/Wallbox-in-die-Homematic-einbinden/_edit#funktion-senden-der-parameter-ohne-display-verwenden)
+**Wichtig:** Wenn die Applikation ohne Display verwendet wird, bitte dieses Kapitel beachten: **Senden ohne Display**
 
 ***
 
