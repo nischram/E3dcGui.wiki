@@ -1,8 +1,8 @@
 _Diese Funktion steht ab der Version V1.89 zur Verfügung!_
 
 Ich habe zwei Optionen eingebaut:
-* [Daten der Wallbox an die Homematic senden](https://github.com/nischram/E3dcGui/wiki/Wallbox-in-Homematic-einbinden#daten-der-wallbox-an-die-homematic-senden)
-* [Parameter von der Homematic abfragen und an die Wallbox senden](https://github.com/nischram/E3dcGui/wiki/Wallbox-in-Homematic-einbinden#parameter-von-der-homematic-abfragen-und-an-die-wallbox-senden)
+* Daten der Wallbox an die Homematic senden  
+* Parameter von der Homematic abfragen und an die Wallbox senden  
 
 Beide Funktionen können getrennt von einander verwendet werden, wobei es sicherlich wichtig ist die Werte aus der Wallbox in den Sendevorgang einzubinden.
 **Wichtig:** Wenn die Applikation ohne Display verwendet wird, bitte dieses Kapitel beachten: [Senden ohne Display](https://github.com/nischram/E3dcGui/wiki/Wallbox-in-die-Homematic-einbinden/_edit#funktion-senden-der-parameter-ohne-display-verwenden)
