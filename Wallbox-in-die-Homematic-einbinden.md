@@ -29,9 +29,9 @@ Sobald die Funktion die Parameter zu Wallbox gesendet hat, wird die "Trigger-Var
 **Ergänzung ab Version V1.92:** Mit zwei verschiedenen Variablen kann die Ladung gestoppt werden oder vorm Laden die Anzahl der Phasen getauscht werden. Beide Variablen werden von Programm wieder auf "false" (oder "falsch") gesetzt.
 
 ## Funktion Senden der Parameter ohne Display verwenden
-Wenn die Funktion **ohne Display** verwendet wird, muss ein zusätzliches Programm kompiliert werden. Da ohne Display das Programm _GuiMain_ nicht läuft, habe ich Teile aus der GuiMain zusätzlich in ein Programm gebracht **_Rscp/wbCheckHM.c_**. Das Kompilieren habe ich nicht automatisch in der Makefile eingebaut, es muss von Hand mit folgendem Befehl ausgeführt werden:  
+Wenn die Funktion **ohne Display** verwendet wird, muss ein zusätzliches Programm kompiliert werden. Da ohne Display das Programm _GuiMain_ nicht läuft, habe ich Teile aus der GuiMain zusätzlich in ein Programm gebracht **_Rscp/actionCheckHM.c_**. Das Kompilieren habe ich nicht automatisch in der Makefile eingebaut, es muss von Hand mit folgendem Befehl ausgeführt werden:  
 ```
-make Rscp/wbCheckHM
+make Rscp/actionCheckHM
 ```
 Wenn die Applikation gestartet ist (über crontab etc.) kann ggf. mit `pstree`überprüft werden ob der Programmteil **_wbCheckHM_** läuft.  
 **Information:** Diesen Programmteil überwache ich nicht mit dem **_watchdog_**
