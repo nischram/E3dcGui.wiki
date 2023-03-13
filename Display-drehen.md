@@ -2,7 +2,7 @@ Um das Display auf dem Kopf einzubauen, muss die Einstellung für die Anzeige un
 
 Beide Einstellungen werden nicht in meiner Software vorgenommen, sondern im Raspberry.
 Bearbeitung wird in der /boot/config.txt vorgenommen.
-Hierfür die Datei mit diesem Befehl öffnen:
+Hierfür die Datei mit diesem Befehl öffnen:   
 `sudo nano /boot/config.txt`
 
 **Anzeige drehen**:  
