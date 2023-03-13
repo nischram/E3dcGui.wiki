@@ -10,7 +10,7 @@ Irgendwo z.B. am Ende der Datei folgende Zeile einfügen:
 `lcd_rotate=2`
 
 **Touch drehen**:  
-folgende Zeile einfügen: 
+folgende Zeile einfügen:  
 `dtoverlay=rpi-ft5406,touchscreen-inverted-x=1,touchscreen-inverted-y=1`
 
 Die Datei nach der Bearbeitung mit "STRG" + "o" speichern und mit "STRG" + "x" schließen.
