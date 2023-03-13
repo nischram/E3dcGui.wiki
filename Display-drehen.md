@@ -1,4 +1,4 @@
-Um das Display auf dem Kopf einzubauen muss die Einstellung für die Anzeige und den Touch gedreht.
+Um das Display auf dem Kopf einzubauen, muss die Einstellung für die Anzeige und den Touch gedreht.
 
 Beide Einstellungen werden nicht in meiner Software vorgenommen, sondern im Raspberry.
 Bearbeitung wird in der /boot/config.txt vorgenommen.
