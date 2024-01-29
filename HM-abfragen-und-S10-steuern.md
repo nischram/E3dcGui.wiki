@@ -44,9 +44,9 @@ Um die Parameter im S10 zu ändern wird die Datei **Rscp/RscpSet.cpp** verwendet
 |RscpSet|-wb|-sonne / -mix|6 - 32A|-BtCno / -BtCyes|-BbCno / -BbCyes|-swPh / -stop|  
 
 Beispiel für Mischbetrieb mit 12A, Batterie wird nicht entladen und hat keine Priorität:  
-`home/pi/E3dcGui/Rscp/RscpSet -wb -mix 12 -BtCno -BbCno`  
+`/home/pi/E3dcGui/Rscp/RscpSet -wb -mix 12 -BtCno -BbCno`  
 oder Sonnenmodus mit 20A, die Batterie kann entladen werden hat keine Priorität und die Anzahl der Phasen wird geändert.   
-`home/pi/E3dcGui/Rscp/RscpSet -wb -sonne 20 -BtCyes -BbCno -swPh` 
+`/home/pi/E3dcGui/Rscp/RscpSet -wb -sonne 20 -BtCyes -BbCno -swPh` 
 
 ### Für die Notstromreserve   
 |Dateiaufruf|Grundfunktion|Maximalwert für Reserve in Wh|Notstrom-Reserve in Wh|
@@ -54,7 +54,7 @@ oder Sonnenmodus mit 20A, die Batterie kann entladen werden hat keine Priorität
 |RscpSet|-ep|abhängig von Batteriegröße|kleiner als 80% Maximalwer|
 
 Beispiel für 3,2kWh bei max. 10kWh die möglich wären:  
-`home/pi/E3dcGui/Rscp/RscpSet -ep 10000 3200`  
+`/home/pi/E3dcGui/Rscp/RscpSet -ep 10000 3200`  
 
 ### Für die Batterie-Limits   
 |Dateiaufruf|Grundfunktion|Modus Automatisch vom System oder Manuell vom User|Maximale Ladeleistung|Maximale Endladeleistung|Startwert der Batterieleistung|
@@ -62,12 +62,12 @@ Beispiel für 3,2kWh bei max. 10kWh die möglich wären:
 |RscpSet|-bl|-blNo / -blYes|0 - 65536 W|0 - 65536 W|0 - 400 W (Eingabe Optional)|  
 
 Beispiel für Manuell mit 2400 W laden und 3000W entladen:  
-`home/pi/E3dcGui/Rscp/RscpSet -bl -blYes 2400 3000`  
+`/home/pi/E3dcGui/Rscp/RscpSet -bl -blYes 2400 3000`  
 Beispiel für Manuell mit 200 W laden und 4500W entladen und einem Schwellwert von 50W:  
-`home/pi/E3dcGui/Rscp/RscpSet -bl -blYes 200 4500 50`  
+`/home/pi/E3dcGui/Rscp/RscpSet -bl -blYes 200 4500 50`  
 Zwei Beispiele für Automatisch:  
-`home/pi/E3dcGui/Rscp/RscpSet -bl -blNo 200 4500 50`  
-`home/pi/E3dcGui/Rscp/RscpSet -bl -blNo`  
+`/home/pi/E3dcGui/Rscp/RscpSet -bl -blNo 200 4500 50`  
+`/home/pi/E3dcGui/Rscp/RscpSet -bl -blNo`  
 
 ## In Planung sind noch folgende Funktionen:
 * Powersave
